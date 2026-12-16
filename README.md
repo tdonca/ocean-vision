@@ -58,7 +58,7 @@ Each Engineering Subdomain's Requirements must be verified against the System En
 
 
 # Further Study and Resources
-- NASA System Engineering resources
-- FDA engineering workflow regulations
+- NASA System Engineering resources (https://www.nasa.gov/reference/systems-engineering-handbook/)
+- FDA engineering workflow regulations 
 - FAA engineering workflow regulations
 - Computer Networks: A Systems Approach
